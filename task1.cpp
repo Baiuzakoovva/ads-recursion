@@ -20,7 +20,6 @@ int main() {
     cout << "x=" << x << " (base 2): " << sumDigits(x, 2)
          << " | Calls: " << calls << endl;
 
-    
     long long n;
     int b;
     if (!(cin >> n >> b)) {
